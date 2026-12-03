@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <meta name="theme-color" content="#12060e" />
-<title>Sofia · 25 años</title>
+<title>Sofi · 25 años</title>
 <meta name="description" content="Acompáñame a celebrar mis 25 años. Sábado 19 de diciembre de 2026." />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Sofia · 25 años" />
-<meta property="og:description" content="Sábado 19 de diciembre de 2026 · 19:00 h. Te esperamos." />
+<meta property="og:title" content="Sofi · 25 años" />
+<meta property="og:description" content="Sábado 19 de diciembre de 2026 · 21:00 hs. Te espero." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Josefin+Sans:wght@300;400;500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet" />
 <style>
   :root{
     --bg:#12060e;
@@ -134,8 +134,8 @@
     padding:0 6px;
   }
   .splash-age{
-    font-family:var(--serif);font-size:15px;letter-spacing:.5em;text-transform:uppercase;
-    color:var(--cream);opacity:.85;margin-top:10px;padding-left:.5em;
+    font-family:"Josefin Sans", var(--sans);font-weight:300;font-size:14px;letter-spacing:.55em;text-transform:uppercase;
+    color:var(--cream);opacity:.9;margin-top:10px;padding-left:.55em;
   }
   .splash-date{
     margin-top:22px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);
@@ -228,8 +228,8 @@
 
   .age-row .rule.rev{background:linear-gradient(90deg,rgba(255,107,189,.75),transparent)}
   .age-row .age{
-    font-family:var(--serif);font-size:15px;letter-spacing:.42em;text-transform:uppercase;
-    color:var(--cream);padding-left:.42em;
+    font-family:"Josefin Sans", var(--sans);font-weight:300;font-size:14px;letter-spacing:.48em;text-transform:uppercase;
+    color:var(--cream);padding-left:.48em;
   }
   .date-line{
     margin-top:26px;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;
@@ -466,7 +466,7 @@
   <div id="splash">
     <div class="splash-inner">
       <span class="splash-kicker">Estás invitado</span>
-      <span class="splash-name">Sofia</span>
+      <span class="splash-name">Sofi</span>
       <span class="splash-age">25 años</span>
       <span class="splash-date">19 · diciembre · 2026</span>
       <button class="open-btn" id="openBtn" type="button">
@@ -488,13 +488,13 @@
     <!-- Portada principal -->
     <header class="hero wrap">
       <p class="eyebrow">Celebra conmigo</p>
-      <h1 class="name">Sofia</h1>
+      <h1 class="name">Sofi</h1>
       <div class="age-row" aria-label="25 años">
         <span class="rule" aria-hidden="true"></span>
         <span class="age">25 años</span>
         <span class="rule rev" aria-hidden="true"></span>
       </div>
-      <p class="date-line"><strong>Sábado</strong> 19 de diciembre<br />2026 · 19:00 h</p>
+      <p class="date-line"><strong>Sábado</strong> 19 de diciembre<br />2026 · 21:00 hs</p>
       <div class="scroll-hint" aria-hidden="true"><span>Desliza</span><span class="line"></span></div>
     </header>
 
@@ -520,17 +520,14 @@
     <section class="wrap">
       <div class="message reveal">
         <div class="ornament" aria-hidden="true"><span class="line"></span><span class="dot"></span><span class="line rev"></span></div>
-        <h2 class="quote">Te esperamos</h2>
-        <p>Gracias por ser parte de mi historia. Quiero celebrar estos 25 años contigo: una noche de risas, abrazos y recuerdos que vamos a guardar para siempre.</p>
-        <p class="signature">Con cariño, Sofia<small>19 · 12 · 2026</small></p>
+        <h2 class="quote">Te espero</h2>
       </div>
     </section>
 
     <!-- Detalles -->
     <section class="wrap" aria-labelledby="details-title">
       <div class="reveal">
-        <p class="kicker">Cuándo y dónde</p>
-        <h2 class="section-title" id="details-title">Los <em>detalles</em></h2>
+        <p class="kicker" id="details-title">Cuándo y dónde</p>
 
         <div class="card">
           <span class="icon" aria-hidden="true">
@@ -539,7 +536,7 @@
           <div class="card-body">
             <p class="card-label">Fecha y hora</p>
             <p class="card-title">Sábado 19 de diciembre</p>
-            <p class="card-sub">2026 · 19:00 h</p>
+            <p class="card-sub">2026 · 21:00 hs</p>
           </div>
         </div>
 
@@ -549,12 +546,22 @@
           </span>
           <div class="card-body">
             <p class="card-label">Lugar</p>
-            <p class="card-title" id="lugar">UPCN Seccional Provincia</p>
+            <p class="card-title" id="lugar">Camping UPCN BA</p>
             <p class="card-sub" id="direccion">Ver ubicación en el mapa</p>
-            <a class="card-link" id="mapsLink" href="https://maps.app.goo.gl/QBKXJZ5Q87CZgcGC7" target="_blank" rel="noopener">
+            <a class="card-link" id="mapsLink" href="https://www.google.com/maps/search/?api=1&query=Camping+UPCN+BA" target="_blank" rel="noopener">
               Cómo llegar
               <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
             </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20.4 7.2 17 3.8a2 2 0 0 0-2.8 0l-9.9 9.9a2 2 0 0 0-.5.9l-.7 3.8 3.8-.7a2 2 0 0 0 .9-.5l9.9-9.9a2 2 0 0 0 .7-2.1Z"/><path d="M13.2 4.8 19.2 10.8"/></svg>
+          </span>
+          <div class="card-body">
+            <p class="card-label">Dress code</p>
+            <p class="card-title">Cómodo para bailar</p>
           </div>
         </div>
       </div>
@@ -565,18 +572,18 @@
       <div class="rsvp reveal">
         <div class="ornament" aria-hidden="true"><span class="line"></span><span class="dot"></span><span class="line rev"></span></div>
         <h2 class="section-title" id="rsvp-title" style="margin-bottom:14px">Confirma tu <em>asistencia</em></h2>
-        <p style="font-size:14px;color:#efd3e2;max-width:330px;margin:0 auto 26px">Tu presencia es el mejor regalo. Avísame con un mensaje y guardo tu lugar.</p>
-        <a class="btn btn-primary" id="waLink" href="https://wa.me/5491164132413?text=%C2%A1Hola!%20Confirmo%20mi%20asistencia%20al%20cumplea%C3%B1os%20de%20Sofia%20%F0%9F%A7%A1" target="_blank" rel="noopener">
+        <p style="font-size:14px;color:#efd3e2;max-width:330px;margin:0 auto 26px">Me encantan los regalos pero tu presencia es el mejor regalo. Avísame si venís con un mensajito así no te pongo en la lista negra.</p>
+        <a class="btn btn-primary" id="waLink" href="https://wa.me/5491164132413?text=%C2%A1Hola!%20Confirmo%20mi%20asistencia%20al%20cumplea%C3%B1os%20de%20Sofi%20%F0%9F%A7%A1" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
           Confirmar por WhatsApp
         </a>
-        <p class="rsvp-note">Antes del 12 de diciembre</p>
+        <p class="rsvp-note">Confirmá antes del 10 de diciembre</p>
       </div>
     </section>
 
     <footer class="wrap">
       <div class="monogram" aria-hidden="true">S</div>
-      <p>Sofia · 25 años</p>
+      <p>Sofi · 25 años</p>
       <p>19 · 12 · 2026</p>
     </footer>
   </main>
@@ -595,15 +602,15 @@
      CONFIGURACIÓN · cambia solo estos datos
      ========================================================= */
   const CONFIG = {
-    nombre: "Sofia",
+    nombre: "Sofi",
     // Hora local de quien abre la invitación.
-    // Para fijar una zona horaria usa, por ejemplo: "2026-12-19T19:00:00-06:00"
-    fecha: "2026-12-19T19:00:00",
-    lugar: "UPCN Seccional Provincia",
+    // Para fijar una zona horaria usa, por ejemplo: "2026-12-19T21:00:00-03:00"
+    fecha: "2026-12-19T21:00:00",
+    lugar: "Camping UPCN BA",
     direccion: "Ver ubicación en el mapa",
-    maps: "https://maps.app.goo.gl/QBKXJZ5Q87CZgcGC7",
+    maps: "https://www.google.com/maps/search/?api=1&query=Camping+UPCN+BA",
     whatsapp: "5491164132413",
-    mensaje: "¡Hola! Confirmo mi asistencia al cumpleaños de Sofia 🧡",
+    mensaje: "¡Hola! Confirmo mi asistencia al cumpleaños de Sofi 🧡",
     // Audio local: Taylor Swift - Cruel Summer (Official Audio)
     musica: "imagenes/Taylor%20Swift%20-%20Cruel%20Summer%20(Official%20Audio).mp3"
   };
@@ -679,7 +686,7 @@
     setNum(els.seconds, pad(s));
 
     $("#countdownNote").textContent = d === 0
-      ? "¡Hoy es el día! Nos vemos a las 19:00"
+      ? "¡Hoy es el día! Nos vemos a las 21:00 hs"
       : d === 1
         ? "Falta 1 día para celebrar"
         : "Faltan " + d + " días para celebrar";
@@ -689,7 +696,7 @@
   setInterval(updateCountdown, 250);
 
   /* ---------- Fondo rotativo de paisajes ---------- */
-  const FOTOS = Array.from({ length: 20 }, (_, i) =>
+  const FOTOS = Array.from({ length: 17 }, (_, i) =>
     "imagenes/paisaje-" + String(i + 1).padStart(2, "0") + ".jpg"
   );
   const bgPhotos = $("#bgPhotos");
